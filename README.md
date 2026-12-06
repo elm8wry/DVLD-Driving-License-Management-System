@@ -149,22 +149,71 @@ InternationalLicenses — Issued international licenses (all historical records 
 
 ---
 
-## Setup & Deployment
-1. Clone the repository
-   git clone https://github.com/elm8wry/Driving_License_Managment_System.git
-2. Open SQL Server Management Studio (SSMS)
-Restore the provided SQL Server database backup or execute the provided .sql script.
-Replace the existing connection string with your SQL Server instance settings.
-3. Open the solution file Driving-License-Managment-System.sln in Visual Studio
-Locate clsDataAccessSettings.cs
-Replace the existing connection string with your SQL Server instance settings.
-Build and Run the Application
-4. Set DVLD as your startup project
-Build the solution (Ctrl+Shift+B)
-Run (F5)
-Use UserName: ahmed / Password: 0000
+## ⚙️ Setup & Deployment
 
-## Screenshots
+Follow these steps to set up and run the DVLD application locally.
+
+### Prerequisites
+
+- Visual Studio 2022 or later
+- Microsoft SQL Server
+- SQL Server Management Studio (SSMS)
+- The .NET Framework version required by the project
+
+### 1. Clone the Repository
+
+Open a terminal and run:
+
+```bash
+git clone https://github.com/elm8wry/DVLD-Driving-License-Management-System.git
+```
+
+### 2. Restore the Database
+
+The repository includes a SQL Server database backup named `DVLD.bak`.
+
+1. Open SQL Server Management Studio (SSMS).
+2. Connect to your SQL Server instance.
+3. Right-click **Databases** and select **Restore Database**.
+4. Select **Device** as the backup source.
+5. Browse and select the `DVLD.bak` file from the cloned repository.
+6. Set the destination database name to `DVLD`.
+7. Click **OK** to complete the restoration.
+
+### 3. Configure the Database Connection
+
+1. Open the project in Visual Studio.
+2. Navigate to the Data Access Layer.
+3. Open `clsDataAccessSettings.cs`.
+4. Locate the `ConnectionString` property.
+5. Update the server name to match your local SQL Server instance.
+
+Example:
+
+```csharp
+public static string ConnectionString =
+    "Server=YOUR_SERVER_NAME;Database=DVLD;Integrated Security=True;TrustServerCertificate=True;";
+```
+
+Replace `YOUR_SERVER_NAME` with your SQL Server instance name.
+
+### 4. Build and Run the Application
+
+1. Open `Driving License Management System.sln` in Visual Studio.
+2. Locate the `DVLD` project in Solution Explorer.
+3. Set it as the Startup Project.
+4. Build the solution using `Ctrl + Shift + B`.
+5. Run the application by pressing `F5`.
+
+### 5. Login
+
+UserName: ahmed / Password : 0000
+
+---
+
+## 📸 Screenshots
+
+Explore the application's interface and main functionalities below.
 
 | Dashboard | Add New Person | Manage People |
 |-----------|--------------|---------------|
