@@ -149,9 +149,8 @@ InternationalLicenses — Issued international licenses (all historical records 
 
 ---
 
-** Setup & Deployment
+## Setup & Deployment
 1. Clone the repository
-```bash
    git clone https://github.com/elm8wry/Driving_License_Managment_System.git
 2. Open SQL Server Management Studio (SSMS)
 Restore the provided SQL Server database backup or execute the provided .sql script.
@@ -166,8 +165,6 @@ Run (F5)
 Use UserName: ahmed / Password: 0000
 
 ## Screenshots
-
-> _(Add screenshots of your application here)_
 
 | Dashboard | Add New Person | Manage People |
 |-----------|--------------|---------------|
