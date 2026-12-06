@@ -1,0 +1,13 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# Database files
+*.bak
+*.mdf
+*.ldf
+
+# User-specific files
+*.user
+*.suo

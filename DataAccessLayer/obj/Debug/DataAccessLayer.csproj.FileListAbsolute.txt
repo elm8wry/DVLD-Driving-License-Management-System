@@ -1,0 +1,12 @@
+C:\Users\sadeq\Desktop\Road Map\Course 19\Driving Lisence Management System\DataAccessLayer\bin\Debug\DataAccessLayer.dll
+C:\Users\sadeq\Desktop\Road Map\Course 19\Driving Lisence Management System\DataAccessLayer\bin\Debug\DataAccessLayer.pdb
+C:\Users\sadeq\Desktop\Road Map\Course 19\Driving Lisence Management System\DataAccessLayer\obj\Debug\DataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\sadeq\Desktop\Road Map\Course 19\Driving Lisence Management System\DataAccessLayer\obj\Debug\DataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\sadeq\Desktop\Road Map\Course 19\Driving Lisence Management System\DataAccessLayer\obj\Debug\DataAccessLayer.dll
+C:\Users\sadeq\Desktop\Road Map\Course 19\Driving Lisence Management System\DataAccessLayer\obj\Debug\DataAccessLayer.pdb
+G:\disk\Programs\visual studio\source\repos\Driving_Lisense_Management_System-master\DataAccessLayer\bin\Debug\DataAccessLayer.dll
+G:\disk\Programs\visual studio\source\repos\Driving_Lisense_Management_System-master\DataAccessLayer\bin\Debug\DataAccessLayer.pdb
+G:\disk\Programs\visual studio\source\repos\Driving_Lisense_Management_System-master\DataAccessLayer\obj\Debug\DataAccessLayer.csproj.AssemblyReference.cache
+G:\disk\Programs\visual studio\source\repos\Driving_Lisense_Management_System-master\DataAccessLayer\obj\Debug\DataAccessLayer.csproj.CoreCompileInputs.cache
+G:\disk\Programs\visual studio\source\repos\Driving_Lisense_Management_System-master\DataAccessLayer\obj\Debug\DataAccessLayer.dll
+G:\disk\Programs\visual studio\source\repos\Driving_Lisense_Management_System-master\DataAccessLayer\obj\Debug\DataAccessLayer.pdb

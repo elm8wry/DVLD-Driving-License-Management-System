@@ -1,0 +1,14 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace DataAccessSettings
+{
+    public class clsDataAccessSettings
+    {
+
+        public static string ConnectionString = "Server=.\\ELM8WRY;Database=DVLD;Integrated Security=True;TrustServerCertificate=True;";
+    }
+}
